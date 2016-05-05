@@ -35,19 +35,21 @@ The output from the commands above should only display the latest esformatter/es
       "jsx",
       "sublime-settings"
     ],
-  "plugins":
-  [
-    "esformatter-jsx",
-  ],
-  "jsx": {
-    "formatJSX": true,
-    // change these to your preferred values
-    // refer to https://github.com/royriojas/esformatter-jsx#best-configuration for more options
-    "attrsOnSameLineAsTag": false, 
-    "maxAttrsOnTag": 1,
-    "firstAttributeOnSameLine": false,
-    "alignWithFirstAttribute": true
-  }
+  "options": {
+    "plugins": [
+      "esformatter-jsx",
+    ],
+    "jsx": {
+      "formatJSX": true,
+      // change these to your preferred values
+      // refer to https://github.com/royriojas/esformatter-jsx#best-configuration for more options
+      "attrsOnSameLineAsTag": false, 
+      "maxAttrsOnTag": 1,
+      "firstAttributeOnSameLine": false,
+      "alignWithFirstAttribute": true
+    }
+    // other esformatter options
+  } 
 }
 ```
 
